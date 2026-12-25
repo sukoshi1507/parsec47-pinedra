@@ -1,0 +1,569 @@
+{
+ "db_id": "parsec47_pinedra",
+ "files": {
+  "_Pinedra Collection/PARSEC47.mgl": {
+   "hash": "dc27323cfdff31da81a13ea052f04108",
+   "size": 128,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/_Pinedra%20Collection/PARSEC47.mgl"
+  },
+  "pinedra/cores.d/parsec47.txt": {
+   "hash": "ef27dd13ae6e918173837db69b4eaf03",
+   "size": 46,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/cores.d/parsec47.txt"
+  },
+  "pinedra/parsec47/LICENSE-PARSEC47.txt": {
+   "hash": "ffde8581f915dccc96fc0c0108a3389b",
+   "size": 1268,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/LICENSE-PARSEC47.txt"
+  },
+  "pinedra/parsec47/LICENSES-libraries.txt": {
+   "hash": "e17d618bd74927465cc4d45272f5b40d",
+   "size": 7755,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/LICENSES-libraries.txt"
+  },
+  "pinedra/parsec47/VERSION": {
+   "hash": "1347633cdf7cdcb2168d61093630d5ae",
+   "size": 6,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/VERSION"
+  },
+  "pinedra/parsec47/data/images/title.bmp": {
+   "hash": "872045444f10475d991d9763299c9a19",
+   "size": 49208,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/images/title.bmp"
+  },
+  "pinedra/parsec47/data/large/57way.xml": {
+   "hash": "57e16d3defdb6ec7ceaaae53fbdb8199",
+   "size": 942,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/57way.xml"
+  },
+  "pinedra/parsec47/data/large/88way.xml": {
+   "hash": "aca4358d1ec7a4c6a082f27ca558148c",
+   "size": 748,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/88way.xml"
+  },
+  "pinedra/parsec47/data/large/allround.xml": {
+   "hash": "6da58a8260ddfd9b02c364d2b677f7b8",
+   "size": 462,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/allround.xml"
+  },
+  "pinedra/parsec47/data/large/dr1_boss_1.xml": {
+   "hash": "8ad31eb859c90e4f706a596e350d0e19",
+   "size": 968,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/dr1_boss_1.xml"
+  },
+  "pinedra/parsec47/data/large/dr1_boss_2.xml": {
+   "hash": "9e2e2dd48c1b8059cb9495131621c878",
+   "size": 938,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/dr1_boss_2.xml"
+  },
+  "pinedra/parsec47/data/large/forward_3way.xml": {
+   "hash": "e64dfaeea8a939f920c9b85a674b3730",
+   "size": 976,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/forward_3way.xml"
+  },
+  "pinedra/parsec47/data/large/grow.xml": {
+   "hash": "88566efbf1bd2098fa5b93b771d612b8",
+   "size": 673,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/grow.xml"
+  },
+  "pinedra/parsec47/data/large/growround.xml": {
+   "hash": "9b2b06c3cc9d32fc440f43b3d201eb43",
+   "size": 853,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/growround.xml"
+  },
+  "pinedra/parsec47/data/large/kr4_boss_rb_rockets.xml": {
+   "hash": "2cf1f782748a7d3abfd9890db015e62f",
+   "size": 1043,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/kr4_boss_rb_rockets.xml"
+  },
+  "pinedra/parsec47/data/large/mnway.xml": {
+   "hash": "061d9f76b308c111092f3c30f8b3e716",
+   "size": 813,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/mnway.xml"
+  },
+  "pinedra/parsec47/data/large/nway.xml": {
+   "hash": "f1ebfab7ecb6f25d1905b85e0c96c2c6",
+   "size": 809,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/nway.xml"
+  },
+  "pinedra/parsec47/data/large/pxa_boss_opening.xml": {
+   "hash": "fa3de36d6a67de5d5d8f81733cabb8c1",
+   "size": 378,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/pxa_boss_opening.xml"
+  },
+  "pinedra/parsec47/data/large/spread2blt.xml": {
+   "hash": "b813dcc095798ab8de85ad57158f8f8a",
+   "size": 851,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/spread2blt.xml"
+  },
+  "pinedra/parsec47/data/large/wide_spread.xml": {
+   "hash": "94a8a6b8c330ef9c117564d2e504f0ce",
+   "size": 731,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/large/wide_spread.xml"
+  },
+  "pinedra/parsec47/data/largemove/down.xml": {
+   "hash": "cb47e81b84b833d9fa1c01ecd0556590",
+   "size": 317,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/largemove/down.xml"
+  },
+  "pinedra/parsec47/data/largemove/down_slow.xml": {
+   "hash": "31a781e1a3a1a2f335b770636a916d8e",
+   "size": 317,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/largemove/down_slow.xml"
+  },
+  "pinedra/parsec47/data/middle/2round.xml": {
+   "hash": "93628599cb13522fa487b0363a4cc56d",
+   "size": 798,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/2round.xml"
+  },
+  "pinedra/parsec47/data/middle/4way.xml": {
+   "hash": "29d2ead16976d0484e65dab137e96d1d",
+   "size": 637,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/4way.xml"
+  },
+  "pinedra/parsec47/data/middle/double_roll_seeds.xml": {
+   "hash": "4f1a3d73311d51658102156951862ce1",
+   "size": 956,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/double_roll_seeds.xml"
+  },
+  "pinedra/parsec47/data/middle/dr1_boss_3.xml": {
+   "hash": "76206522531166be8c5a2e5d25a9736c",
+   "size": 956,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/dr1_boss_3.xml"
+  },
+  "pinedra/parsec47/data/middle/kr3_boss_fastspread.xml": {
+   "hash": "67c7f932f591b0bce679f7b6867a406a",
+   "size": 715,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/kr3_boss_fastspread.xml"
+  },
+  "pinedra/parsec47/data/middle/nwroll.xml": {
+   "hash": "12c9f8ceecd39870fdd24922a40b1ee6",
+   "size": 782,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/nwroll.xml"
+  },
+  "pinedra/parsec47/data/middle/roll2way.xml": {
+   "hash": "3aabd4989477645d6b0bb7edfd7b094c",
+   "size": 494,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/roll2way.xml"
+  },
+  "pinedra/parsec47/data/middle/roll4way.xml": {
+   "hash": "b29183257ad882a02700ca475181bfdd",
+   "size": 868,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/roll4way.xml"
+  },
+  "pinedra/parsec47/data/middle/shotgun.xml": {
+   "hash": "f24f8647c89f3905b673406aa247b4a1",
+   "size": 706,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/shotgun.xml"
+  },
+  "pinedra/parsec47/data/middle/spread_bf.xml": {
+   "hash": "aff508f82c6df0056fd8627a906aafd5",
+   "size": 1005,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middle/spread_bf.xml"
+  },
+  "pinedra/parsec47/data/middlebackmove/up.xml": {
+   "hash": "cb47e81b84b833d9fa1c01ecd0556590",
+   "size": 317,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlebackmove/up.xml"
+  },
+  "pinedra/parsec47/data/middlemove/back.xml": {
+   "hash": "cf9077317d82f51069c7d8b3e8630c8b",
+   "size": 509,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlemove/back.xml"
+  },
+  "pinedra/parsec47/data/middlemove/curve.xml": {
+   "hash": "06862db198167defa802689b8cad4a13",
+   "size": 427,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlemove/curve.xml"
+  },
+  "pinedra/parsec47/data/middlemove/down.xml": {
+   "hash": "cb47e81b84b833d9fa1c01ecd0556590",
+   "size": 317,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlemove/down.xml"
+  },
+  "pinedra/parsec47/data/middlemove/down_fast.xml": {
+   "hash": "ae8d1f15ccbe41b0f3802d0480526ae6",
+   "size": 317,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlemove/down_fast.xml"
+  },
+  "pinedra/parsec47/data/middlemove/down_slow.xml": {
+   "hash": "31a781e1a3a1a2f335b770636a916d8e",
+   "size": 317,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlemove/down_slow.xml"
+  },
+  "pinedra/parsec47/data/middlesub/shot.xml": {
+   "hash": "81ea6853b7355b0c5c134cf12c8cb244",
+   "size": 418,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlesub/shot.xml"
+  },
+  "pinedra/parsec47/data/middlesub_lock/shot.xml": {
+   "hash": "227ff1c9b3e1dac8be007e2289a0dd46",
+   "size": 426,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/middlesub_lock/shot.xml"
+  },
+  "pinedra/parsec47/data/morph/248shot.xml": {
+   "hash": "968ba2992844c2e3559c8993154aa5a9",
+   "size": 870,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/248shot.xml"
+  },
+  "pinedra/parsec47/data/morph/3way.xml": {
+   "hash": "6155e334338366327870459dbc7faa89",
+   "size": 495,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/3way.xml"
+  },
+  "pinedra/parsec47/data/morph/6gt.xml": {
+   "hash": "83b7fc4ec73512f7549a84f471d83ae1",
+   "size": 1428,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/6gt.xml"
+  },
+  "pinedra/parsec47/data/morph/accel.xml": {
+   "hash": "732d161f08c6af77d9b64e9586550dfe",
+   "size": 587,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/accel.xml"
+  },
+  "pinedra/parsec47/data/morph/bar.xml": {
+   "hash": "d5c0c10437daa9f27ef7e5a3f82cfe7b",
+   "size": 559,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/bar.xml"
+  },
+  "pinedra/parsec47/data/morph/divide.xml": {
+   "hash": "0622dbf2b3eccc56e1813962b8de2532",
+   "size": 492,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/divide.xml"
+  },
+  "pinedra/parsec47/data/morph/fire_slowshot.xml": {
+   "hash": "f2d4cf1ee108ad4b93b2dc86f03592a6",
+   "size": 391,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/fire_slowshot.xml"
+  },
+  "pinedra/parsec47/data/morph/kr1b_bit_shot.xml": {
+   "hash": "c2ae995be8e8913085100e877f8567b8",
+   "size": 744,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/kr1b_bit_shot.xml"
+  },
+  "pinedra/parsec47/data/morph/nway.xml": {
+   "hash": "8cf842295a88a37bf3efa0a8fc4d948c",
+   "size": 880,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/nway.xml"
+  },
+  "pinedra/parsec47/data/morph/side_back_shot.xml": {
+   "hash": "b32b2977413958f286b1dee8d18afc90",
+   "size": 492,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/side_back_shot.xml"
+  },
+  "pinedra/parsec47/data/morph/sideway.xml": {
+   "hash": "4e2e5071c15083174103dcc309283ac1",
+   "size": 657,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/sideway.xml"
+  },
+  "pinedra/parsec47/data/morph/slowdown.xml": {
+   "hash": "537c42c47c00b55eb25bdbca9c5ff181",
+   "size": 598,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/slowdown.xml"
+  },
+  "pinedra/parsec47/data/morph/spread.xml": {
+   "hash": "44f79cd101996790c08a305080e0449f",
+   "size": 876,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/spread.xml"
+  },
+  "pinedra/parsec47/data/morph/twin.xml": {
+   "hash": "40ab2d4141ad2b47b05a0797e7b83189",
+   "size": 1158,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/twin.xml"
+  },
+  "pinedra/parsec47/data/morph/wide.xml": {
+   "hash": "7b34b8cd274448edfb17540dc94e0175",
+   "size": 593,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph/wide.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/248shot.xml": {
+   "hash": "f3b4af18d7093ca039e015dfdbe0450a",
+   "size": 567,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/248shot.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/3way.xml": {
+   "hash": "f8b0c8de8e73e767034c3b4f90fcaaec",
+   "size": 513,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/3way.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/6gt.xml": {
+   "hash": "52f91d5f09d544a028309a86dc757313",
+   "size": 1431,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/6gt.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/accel.xml": {
+   "hash": "92913c94c017e226697ce53a9624fcdb",
+   "size": 587,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/accel.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/bar.xml": {
+   "hash": "8aa9af3a9aa85fc7e0812cee076ef19f",
+   "size": 558,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/bar.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/divide.xml": {
+   "hash": "df1693e39c7eeb298d7a32e9dc955768",
+   "size": 509,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/divide.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/fire_slowshot.xml": {
+   "hash": "1aec4ec6a7171eaee9e73e49491bc14e",
+   "size": 390,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/fire_slowshot.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/kr1b_bit_shot.xml": {
+   "hash": "21c57fccbe82f9cb0f93bfa706b231d9",
+   "size": 744,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/kr1b_bit_shot.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/nway.xml": {
+   "hash": "8cf842295a88a37bf3efa0a8fc4d948c",
+   "size": 880,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/nway.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/side_back_shot.xml": {
+   "hash": "b32b2977413958f286b1dee8d18afc90",
+   "size": 492,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/side_back_shot.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/sideway.xml": {
+   "hash": "da831cc60ae2d2d9a719476afa836d76",
+   "size": 655,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/sideway.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/slowdown.xml": {
+   "hash": "a2190a2826b08791ffe23448b22af848",
+   "size": 598,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/slowdown.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/spread.xml": {
+   "hash": "e169b73428d1c24cb99f95fa2ba8d06b",
+   "size": 876,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/spread.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/twin.xml": {
+   "hash": "ec9cf7af431af0efa1ddee46a87e4709",
+   "size": 1158,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/twin.xml"
+  },
+  "pinedra/parsec47/data/morph_lock/wide.xml": {
+   "hash": "f10f739c69d6e40b8de0e07412c9a722",
+   "size": 601,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/morph_lock/wide.xml"
+  },
+  "pinedra/parsec47/data/small/shot.xml": {
+   "hash": "b315c793d3e92d93cfbaaa34dae26760",
+   "size": 469,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/small/shot.xml"
+  },
+  "pinedra/parsec47/data/small_lock/shot.xml": {
+   "hash": "69896d6020823edb0416866ed449dbd3",
+   "size": 351,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/small_lock/shot.xml"
+  },
+  "pinedra/parsec47/data/smallmove/248shot.xml": {
+   "hash": "834d7086bb8270c510b56151bdcf2de4",
+   "size": 637,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/248shot.xml"
+  },
+  "pinedra/parsec47/data/smallmove/3waychase.xml": {
+   "hash": "2da0effc5edeb2400e0dc5257592de44",
+   "size": 421,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/3waychase.xml"
+  },
+  "pinedra/parsec47/data/smallmove/6gt.xml": {
+   "hash": "9465076fb5b5e8e59d60504b78818812",
+   "size": 614,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/6gt.xml"
+  },
+  "pinedra/parsec47/data/smallmove/accel.xml": {
+   "hash": "912fe9cf74ce3d3167f045c2d4ae3e44",
+   "size": 594,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/accel.xml"
+  },
+  "pinedra/parsec47/data/smallmove/accum.xml": {
+   "hash": "3749b32849a599b7d0cc7a2e8477b314",
+   "size": 449,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/accum.xml"
+  },
+  "pinedra/parsec47/data/smallmove/bar.xml": {
+   "hash": "a76646a5714a92392ab303b23e097a82",
+   "size": 414,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/bar.xml"
+  },
+  "pinedra/parsec47/data/smallmove/bit_move.xml": {
+   "hash": "98a779790becc930a44b76a989ba2176",
+   "size": 913,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/bit_move.xml"
+  },
+  "pinedra/parsec47/data/smallmove/ikr5_vrp.xml": {
+   "hash": "0d9043691342c083f573a5a80773b3c1",
+   "size": 448,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/ikr5_vrp.xml"
+  },
+  "pinedra/parsec47/data/smallmove/kr1_boss_bit.xml": {
+   "hash": "8594f43b42bba6435d48f26ffb8d3c0d",
+   "size": 406,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/kr1_boss_bit.xml"
+  },
+  "pinedra/parsec47/data/smallmove/nway.xml": {
+   "hash": "c90769dcd05ac5b5a3498d5ffd50441e",
+   "size": 495,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/nway.xml"
+  },
+  "pinedra/parsec47/data/smallmove/rndway.xml": {
+   "hash": "9a654a90b161067ede3cd46a6b4e7583",
+   "size": 432,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/rndway.xml"
+  },
+  "pinedra/parsec47/data/smallmove/slowdown.xml": {
+   "hash": "4d7af3354165d61b27ca897d87fc28a7",
+   "size": 602,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/slowdown.xml"
+  },
+  "pinedra/parsec47/data/smallmove/spread.xml": {
+   "hash": "3161377e4daadbd1e902c7be920d5a8c",
+   "size": 419,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/spread.xml"
+  },
+  "pinedra/parsec47/data/smallmove/twin.xml": {
+   "hash": "a0a7f654dc360b78a4667231da62735b",
+   "size": 448,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/twin.xml"
+  },
+  "pinedra/parsec47/data/smallmove/twin_extend.xml": {
+   "hash": "ffa745accdcbcaf09e2f8283dafcbb0d",
+   "size": 436,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallmove/twin_extend.xml"
+  },
+  "pinedra/parsec47/data/smallsidemove/3waychase.xml": {
+   "hash": "2da0effc5edeb2400e0dc5257592de44",
+   "size": 421,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallsidemove/3waychase.xml"
+  },
+  "pinedra/parsec47/data/smallsidemove/downaccel.xml": {
+   "hash": "d93e09fb310ac7142ddf66d36f8b5137",
+   "size": 410,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallsidemove/downaccel.xml"
+  },
+  "pinedra/parsec47/data/smallsidemove/straight.xml": {
+   "hash": "9cd523c7aa20bfd97a0ef8a4dbd82229",
+   "size": 321,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallsidemove/straight.xml"
+  },
+  "pinedra/parsec47/data/smallsidemove/upaccel.xml": {
+   "hash": "30053b74f0f346f20731a492c90975ae",
+   "size": 497,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/smallsidemove/upaccel.xml"
+  },
+  "pinedra/parsec47/data/sounds/bossdst.wav": {
+   "hash": "8ab06fe346a6abed1e75b2dfa231ac3b",
+   "size": 168032,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/bossdst.wav"
+  },
+  "pinedra/parsec47/data/sounds/enemydst.wav": {
+   "hash": "c8b298d3ff6589ce9609bc8c51ff7e49",
+   "size": 46498,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/enemydst.wav"
+  },
+  "pinedra/parsec47/data/sounds/extend.wav": {
+   "hash": "1d507c85ce610fd6c085110edda89742",
+   "size": 141812,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/extend.wav"
+  },
+  "pinedra/parsec47/data/sounds/getbonus.wav": {
+   "hash": "bb4807e02227e86972155dad76f99ce0",
+   "size": 23280,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/getbonus.wav"
+  },
+  "pinedra/parsec47/data/sounds/largedst.wav": {
+   "hash": "16612b4c2f2d7e1f3e2cce8f9b9274f9",
+   "size": 89184,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/largedst.wav"
+  },
+  "pinedra/parsec47/data/sounds/laser.wav": {
+   "hash": "e0962ac20ba7dcc91c94b9ec4f087e02",
+   "size": 32434,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/laser.wav"
+  },
+  "pinedra/parsec47/data/sounds/lock.wav": {
+   "hash": "ef86bad3a313e7c7cc4176870a693456",
+   "size": 15802,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/lock.wav"
+  },
+  "pinedra/parsec47/data/sounds/ptn0.ogg": {
+   "hash": "c1c66e1fabd5b97888114e732bf00d1c",
+   "size": 801176,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/ptn0.ogg"
+  },
+  "pinedra/parsec47/data/sounds/ptn1.ogg": {
+   "hash": "c9b5c2fffb848ff675948fab111464f6",
+   "size": 795119,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/ptn1.ogg"
+  },
+  "pinedra/parsec47/data/sounds/ptn2.ogg": {
+   "hash": "e5af0131bf1f1a9e846e3d0f145f66fd",
+   "size": 1056826,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/ptn2.ogg"
+  },
+  "pinedra/parsec47/data/sounds/ptn3.ogg": {
+   "hash": "95614884fce5c0dcd1d8aec310ea7f99",
+   "size": 875537,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/ptn3.ogg"
+  },
+  "pinedra/parsec47/data/sounds/rollchg.wav": {
+   "hash": "1e0b01e9c5850cc6730b6dcc0fdb0979",
+   "size": 34848,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/rollchg.wav"
+  },
+  "pinedra/parsec47/data/sounds/rollrls.wav": {
+   "hash": "415f3ea11614a46a0f0ae2a1d0458fad",
+   "size": 46390,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/rollrls.wav"
+  },
+  "pinedra/parsec47/data/sounds/shipdst.wav": {
+   "hash": "b32cdac1c21def343256981f03c440fd",
+   "size": 64256,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/shipdst.wav"
+  },
+  "pinedra/parsec47/data/sounds/shot.wav": {
+   "hash": "8c0c08286bc06cb0dde8cb83410b4e61",
+   "size": 14258,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/data/sounds/shot.wav"
+  },
+  "pinedra/parsec47/parsec47": {
+   "hash": "ac5206d44c8e70a30a50460e0cbe21ee",
+   "size": 1706244,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/parsec47"
+  },
+  "pinedra/parsec47/run.sh": {
+   "hash": "ab9cd6e5bb9fc2a27321446c0643a529",
+   "size": 779,
+   "url": "https://raw.githubusercontent.com/sukoshi1507/parsec47-pinedra/ad345b45dff0b07d1308c91362ba589af06c48f8/files/pinedra/parsec47/run.sh"
+  }
+ },
+ "folders": {
+  "_Pinedra Collection": {},
+  "pinedra": {},
+  "pinedra/cores.d": {},
+  "pinedra/parsec47": {},
+  "pinedra/parsec47/data": {},
+  "pinedra/parsec47/data/images": {},
+  "pinedra/parsec47/data/large": {},
+  "pinedra/parsec47/data/largemove": {},
+  "pinedra/parsec47/data/middle": {},
+  "pinedra/parsec47/data/middlebackmove": {},
+  "pinedra/parsec47/data/middlemove": {},
+  "pinedra/parsec47/data/middlesub": {},
+  "pinedra/parsec47/data/middlesub_lock": {},
+  "pinedra/parsec47/data/morph": {},
+  "pinedra/parsec47/data/morph_lock": {},
+  "pinedra/parsec47/data/small": {},
+  "pinedra/parsec47/data/small_lock": {},
+  "pinedra/parsec47/data/smallmove": {},
+  "pinedra/parsec47/data/smallsidemove": {},
+  "pinedra/parsec47/data/sounds": {}
+ },
+ "timestamp": 1798242979,
+ "v": 1
+}
