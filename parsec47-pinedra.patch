@@ -78,7 +78,7 @@ index efd15dd..2aed65a 100644
  	pPrsd = true;
  	resumePause();
 diff --git i/sources/src/abagames/p47/P47PrefManager.d w/sources/src/abagames/p47/P47PrefManager.d
-index 6e99ef4..9d8cb9a 100644
+index 6e99ef4..7228bd0 100644
 --- i/sources/src/abagames/p47/P47PrefManager.d
 +++ w/sources/src/abagames/p47/P47PrefManager.d
 @@ -7,6 +7,8 @@ module abagames.p47.P47PrefManager;
@@ -102,16 +102,85 @@ index 6e99ef4..9d8cb9a 100644
    private void init() {
      for (int k = 0; k < MODE_NUM; k++) {
        for (int i = 0; i < DIFFICULTY_NUM; i++) {
-@@ -56,7 +63,7 @@ public class P47PrefManager: PrefManager {
+@@ -42,42 +49,68 @@ public class P47PrefManager: PrefManager {
+   private void loadPrevVersionData(File fd) {
+     int[1] read_data;
+     for (int i = 0; i < DIFFICULTY_NUM; i++) {
+-      fd.rawRead(read_data);
++      if (fd.rawRead(read_data).length != read_data.length)
++        throw new Exception("Incomplete save data");
+       reachedParsec[0][i] = read_data[0];
+-      fd.rawRead(hiScore[0][i]);
++      if (fd.rawRead(hiScore[0][i]).length != hiScore[0][i].length)
++        throw new Exception("Incomplete save data");
+     }
+     int[2] read_data2;
+-    fd.rawRead(read_data2);
++    if (fd.rawRead(read_data2).length != read_data2.length)
++      throw new Exception("Incomplete save data");
+     selectedDifficulty = read_data2[0];
+     selectedParsecSlot = read_data2[1];
+   }
+ 
++  private void validate() {
++    if (selectedMode < 0 || selectedMode >= MODE_NUM ||
++        selectedDifficulty < 0 || selectedDifficulty >= DIFFICULTY_NUM ||
++        selectedParsecSlot < 0 || selectedParsecSlot >= REACHED_PARSEC_SLOT_NUM)
++      throw new Exception("Invalid selection");
++    foreach (k; 0 .. MODE_NUM)
++      foreach (i; 0 .. DIFFICULTY_NUM) {
++        if (reachedParsec[k][i] < 0 || reachedParsec[k][i] > int.max - 10)
++          throw new Exception("Invalid distance");
++        foreach (score; hiScore[k][i])
++          if (score < 0)
++            throw new Exception("Invalid high score");
++      }
++    if (selectedParsecSlot > 0 &&
++        reachedParsec[selectedMode][selectedDifficulty] <= 10 * selectedParsecSlot)
++      throw new Exception("Locked starting point");
++  }
++
+   public override void load() {
      scope File fd;
      try {
        int[1] read_data;
 -      fd.open(PREF_FILE);
+-      fd.rawRead(read_data);
 +      fd.open(prefFile());
-       fd.rawRead(read_data);
++      if (fd.rawRead(read_data).length != read_data.length)
++        throw new Exception("Incomplete save data");
        if (read_data[0] == PREV_VERSION_NUM) {
  	init();
-@@ -96,9 +103,10 @@ public class P47PrefManager: PrefManager {
+ 	loadPrevVersionData(fd);
+-	fd.close();
++	validate();
+ 	return;
+       } else if (read_data[0] != VERSION_NUM) {
+ 	throw new Exception("Wrong version num");
+       }
+       for (int k = 0; k < MODE_NUM; k++) {
+ 	for (int i = 0; i < DIFFICULTY_NUM; i++) {
+-	  fd.rawRead(read_data);
++	  if (fd.rawRead(read_data).length != read_data.length)
++	    throw new Exception("Incomplete save data");
+ 	  reachedParsec[k][i] = read_data[0];
+-	  fd.rawRead(hiScore[k][i]);
++	  if (fd.rawRead(hiScore[k][i]).length != hiScore[k][i].length)
++	    throw new Exception("Incomplete save data");
+ 	}
+       }
+       int[3] read_data2;
+-      fd.rawRead(read_data2);
++      if (fd.rawRead(read_data2).length != read_data2.length)
++        throw new Exception("Incomplete save data");
+       selectedDifficulty = read_data2[0];
+       selectedParsecSlot = read_data2[1];
+       selectedMode = read_data2[2];
++      validate();
+     } catch (Exception e) {
+       init();
+     } finally {
+@@ -96,9 +129,10 @@ public class P47PrefManager: PrefManager {
    }
  
    public override void save() {
@@ -124,7 +193,7 @@ index 6e99ef4..9d8cb9a 100644
        int[1] write_data = [VERSION_NUM];
        fd.rawWrite(write_data);
        for (int k = 0; k < MODE_NUM; k++) {
-@@ -110,8 +118,10 @@ public class P47PrefManager: PrefManager {
+@@ -110,8 +144,10 @@ public class P47PrefManager: PrefManager {
        }
        const int[3] write_data2 = [selectedDifficulty, selectedParsecSlot, selectedMode];
        fd.rawWrite(write_data2);

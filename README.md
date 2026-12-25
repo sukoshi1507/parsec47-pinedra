@@ -4,7 +4,23 @@
 
 ![Two moments of the game](screenshot.png)
 
-*Pictures from the same code built for the PC.*
+*Pictures from the same code built for the PC. [En français plus bas.](#en-français)*
+
+It is not part of Pinedra Collection and not made by ABA Games: please report problems with it [here](https://github.com/sukoshi1507/parsec47-pinedra/issues).
+
+## Installing
+
+You need a MiSTer with Pinedra Collection installed and set up (`pinedra_setup` run once).
+
+**With update_all** (keeps it up to date):
+
+1. Download [`downloader_parsec47_pinedra.ini`](https://github.com/sukoshi1507/parsec47-pinedra/releases/latest/download/downloader_parsec47_pinedra.ini) into the SD card's top folder, next to `downloader.ini`.
+2. Run `update_all`.
+3. In MiSTer's menu: **Pinedra Collection**, then **PARSEC47**.
+
+**By hand:** unpack the zip of the [latest release](https://github.com/sukoshi1507/parsec47-pinedra/releases/latest) into the SD card's top folder.
+
+Pinedra Collection's own page of games does not show PARSEC47: start it from MiSTer's menu.
 
 ## Playing
 
@@ -24,9 +40,18 @@ The stages are endless and made at random. The game goes on until all ships are 
 
 An extra ship comes at 200,000 points, then at 500,000 and every 500,000 after that. The scores (`p47.prf`) are kept in `games/pinedra/parsec47`, on the drive Pinedra Collection uses for its games.
 
+## Tested
+
+On one MiSTer at 640 × 480, an automated test with a virtual controller started a game,
+paused it and returned to the title. The test played both ROLL and LOCK.
+The test used a simulated clock. Physical controls, sound quality and smoothness during
+busy scenes still need a playtest.
+
 ## What the patch changes
 - The D-pad works, Start pauses, Select leaves a paused game.
-- Scores are saved at each game over, first thing on leaving, and never half written.
+- The game saves scores at game over and on exit. It checks both the original and current
+  score formats (10 and 20) for incomplete records, invalid menu choices and locked starting
+  points before using the saved selection.
 - Barrages are loaded in the order of their names, not the disk's.
 - A shorter sound buffer.
 
@@ -37,3 +62,15 @@ Pinedra Collection's own `build.sh WORKDIR` first (runtime and the `pinedra-arm`
 
 ## Credits
 PARSEC47 is by Kenta Cho, the version for D 2 and SDL2 by M-HT, libBulletML by shinichiro.h. Pinedra GPU and Pinedra Collection are by catallo and their contributors. See `LICENSE-PARSEC47.txt` and `LICENSES-libraries.txt`. The port was made by sukoshi1507.
+
+## En français
+
+Portage non officiel de PARSEC47 sur MiSTer. Il faut Pinedra Collection déjà installé. Le jeu est gratuit et fourni.
+
+1. Mets [`downloader_parsec47_pinedra.ini`](https://github.com/sukoshi1507/parsec47-pinedra/releases/latest/download/downloader_parsec47_pinedra.ini) à la racine de la carte SD, à côté de `downloader.ini`.
+2. Lance `update_all`.
+3. Dans le menu du MiSTer : **Pinedra Collection**, puis **PARSEC47**.
+
+Sans `update_all`, décompresse le zip de la dernière version à la racine de la carte SD.
+
+A ou Y tire, B ou X ralentit et charge l'attaque spéciale, Start met en pause, Select pendant la pause revient au titre.
