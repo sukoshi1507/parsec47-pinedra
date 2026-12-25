@@ -1,0 +1,1 @@
+p_PARSEC47|/media/fat/pinedra/parsec47/run.sh
