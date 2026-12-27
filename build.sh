@@ -7,6 +7,7 @@
 # parsec47-pinedra.patch (see README.md). libBulletML: the sources in github.com/ledyba/noiz2sa at 15a7392,
 # which the game calls through bulletml_d.cpp.
 # Out: WORKDIR/parsec47-card/, the files as they go onto the MiSTer's card.
+# With COLLECTION=1: WORKDIR/parsec47-mister/, the program alone for Pinedra Collection.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 W=$(cd "${1:?WORKDIR}" && pwd)
@@ -23,7 +24,7 @@ git -C "$W/parsec47-bulletml" fetch -q --depth 1 https://github.com/ledyba/noiz2
 git -C "$W/parsec47-bulletml" checkout -q FETCH_HEAD
 cp "$HERE/bulletml_d.cpp" "$W/parsec47-bulletml/"
 
-docker run --rm -u "$(id -u):$(id -g)" -v "$W:/w" -w /w/parsec47-src/sources pinedra-arm-d bash -euo pipefail -c '
+docker run --rm --network none -u "$(id -u):$(id -g)" -v "$W:/w" -w /w/parsec47-src/sources pinedra-arm-d bash -euo pipefail -c '
 ARCH="-mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard" O=/w/parsec47-obj
 export FLAGS="-O2 -frelease -fdata-sections -ffunction-sections -fno-section-anchors $ARCH -Iimport -Isrc -fversion=BindSDL_Static -fversion=SDL_201 -fversion=SDL_Mixer_202"
 find import src -name "*.d" ! -name dirent.d | xargs -P "$(nproc)" -I{} sh -c "arm-linux-gnueabihf-gdc-10 \$FLAGS -c -o $O/\$(echo {} | tr / _).o {}"
@@ -38,6 +39,14 @@ arm-linux-gnueabihf-gdc-10 $ARCH -o $O/parsec47 $O/*.o -Wl,--gc-sections -static
     -L/w/runtime/lib -Wl,-rpath-link,/w/runtime/lib -lGL -lSDL2_mixer -lSDL2 "$(arm-linux-gnueabihf-g++ -print-file-name=libstdc++.a)"
 arm-linux-gnueabihf-strip $O/parsec47
 '
+# Collection installs the player's assets separately and generates the menu entry.
+if [[ ${COLLECTION:-0} == 1 ]]; then
+    G="$W/parsec47-mister"
+    mkdir "$G"
+    cp "$W/parsec47-obj/parsec47" "$HERE/run.sh" "$HERE/VERSION" "$HERE/LICENSE-PARSEC47.txt" "$HERE/LICENSES-libraries.txt" "$G/"
+    chmod +x "$G/run.sh" "$G/parsec47"
+    exit 0
+fi
 C=$W/parsec47-card G=$W/parsec47-card/pinedra/parsec47
 rm -rf "$C"
 mkdir -p "$G/data" "$C/pinedra/cores.d" "$C/_Pinedra Collection"
