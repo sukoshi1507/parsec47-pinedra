@@ -46,8 +46,7 @@ An extra ship comes at 200,000 points, then at 500,000 and every 500,000 after t
 
 On one MiSTer at 640 × 480, an automated test with a virtual controller started a game,
 paused it and returned to the title. The test played both ROLL and LOCK.
-The test used a simulated clock. Physical controls, sound quality and smoothness during
-busy scenes still need a playtest.
+The test used a simulated clock. It was then played on the same MiSTer with a gamepad: controls, sound, smoothness and saved scores were fine.
 
 ## What the patch changes
 - The D-pad works, Start pauses, Select leaves a paused game.
